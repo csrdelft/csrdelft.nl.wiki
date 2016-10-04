@@ -18,6 +18,7 @@ Legenda:
 | Forum               | v | v | v | v | v |   | v | HTML |
 | Groepen             | v | v | v | v | v | v |   | HTML |
 | Documenten          | v | v | v |   |   | v | v | mixed |
+| Eetplan             | v | v | v | v | v | v | v | mixed |
 | Login               | v | v | v | v | v | v | v | mixed |
 | Profiel             | v | v | v | v | v | v | v | HTML |
 | Ledenlijst          |   |   |   |   |   |   |   | mixed |
