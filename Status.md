@@ -31,4 +31,4 @@ Legenda:
 | Mededelingen        | v | v |   | v | v |   | v | HTML |
 | Menu                | v | v | v | v | v | v | v | mixed |
 | InstellingenWebstek | v | v |   | v | v |   | v | mixed |
-| Peilingen           |   |   |   |   |   |   | v | HTML |
+| Peilingen           | v | v | v | v | v |   | v | HTML |
