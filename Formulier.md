@@ -146,9 +146,6 @@ $fields[] = new RequiredLidField('noviet', 'Noviet', '', 'novieten');
 |
 |(Required)TextField
 |(Required)FileNameField
-|(Required)LandField
-|(Required)RechtenField
-|(Required)LidField
 |(Required)EntityField
 |StudieField
 |(Required)EmailField
