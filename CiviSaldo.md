@@ -6,10 +6,18 @@ Het CiviSaldo gaat beide saldo's vervangen zodat er gegeten en gedronken kan wor
 
 # Eisen
 
-Het CiviSaldo moet goed inzichtelijk zijn. Losse transacties moeten terug te vinden zijn en het moet makkelijker worden om te controleren of alles nog correct is.
+Het CiviSaldo moet goed inzichtelijk zijn. Losse transacties moeten terug te vinden zijn en het moet makkelijker worden om te controleren of alles nog correct is. Het moet ook mogelijk worden om de gegevens te exporteren naar exact, zodat transacties te controleren zijn.
 
 # Proces
 
 Om het overstappen van twee saldo's naar een zo veilig mogelijk te laten verlopen worden eerst beide systemen gelijkgetrokken, op gebied van technologie en op gebied van werking. Het MaalCie fiscaat is sinds 2007 nauwelijks veranderd, terwijl het SocCie fiscaat in 2014 aardig omgegooid is.
 
 Zodra beide saldo's ongeveer hetzelfde werken is de overstap snel gemaakt. Er moet nog wel fiscaal uitgezocht worden hoe precies dit potje gebruikt gaat worden.
+
+# Obstakels
+
+Er wordt meer afhankelijkheid gecreëerd, dit systeem zal eventueel uitgroeien tot de financiële ruggengraat van de vereniging. Er moet gegarandeerd kunnen worden dat het werkt.
+
+# Toekomst
+
+Een wens is nog om een integratie te bouwen voor de PIN automaat, zodat bij iedere pintransactie gegarandeerd een transactie in het systeem staat en visa versa. Dit betekent wel dat bijvoorbeeld pintransacties op het feest ook via het centrale systeem moeten gaan, wat een kleine drempel is.
