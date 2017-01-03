@@ -23,3 +23,5 @@ MaalCie boetes kunnen niet meer op de traditionele manier uitgedeeld worden. Er 
 # Toekomst
 
 Een wens is nog om een integratie te bouwen voor de PIN automaat, zodat bij iedere pintransactie gegarandeerd een transactie in het systeem staat en visa versa. Dit betekent wel dat bijvoorbeeld pintransacties op het feest ook via het centrale systeem moeten gaan, wat een kleine drempel is.
+
+Daarnaast zou integratie met Exact Online een mooie toevoeging zijn, hier zouden fisci bijvoorbeeld met een druk op de knop Exact met de stek kunnen synchroniseren. Wat hier precies uit te halen is, moet nog worden uitgezocht.
