@@ -18,6 +18,8 @@ Zodra beide saldo's ongeveer hetzelfde werken is de overstap snel gemaakt. Er mo
 
 Er wordt meer afhankelijkheid gecreëerd, dit systeem zal eventueel uitgroeien tot de financiële ruggengraat van de vereniging. Er moet gegarandeerd kunnen worden dat het werkt.
 
+MaalCie boetes kunnen niet meer op de traditionele manier uitgedeeld worden. Er moet een boete systeem verzonnen worden wat voor alle transacties geldt of boetes moeten afgeschaft worden. Een optie zou zijn om en formule te bepalen die een percentage berekend wat extra over een bestelling wordt gehaald als een bestelling in het rood terecht komt. 1% boete per euro rood bijvoorbeeld.
+
 # Toekomst
 
 Een wens is nog om een integratie te bouwen voor de PIN automaat, zodat bij iedere pintransactie gegarandeerd een transactie in het systeem staat en visa versa. Dit betekent wel dat bijvoorbeeld pintransacties op het feest ook via het centrale systeem moeten gaan, wat een kleine drempel is.
