@@ -7,6 +7,8 @@ Het framework is een compleet MVC framework met alles erop en eraan, het grootst
  * [View](Framework-View)
  * [Controller](Framework-Controller)
 
+Zie ook [csrdelft.github.io/orm](https://csrdelft.github.io/orm) voor de meest up-to-date documentatie.
+
 ## ORM
 
 In het framework zit een ORM gebouwd, deze is voornamelijk gebasseerd op de ActiveRecord principes. In ORM-wereld zijn er in principe twee manieren om ORM te doen: ActiveRecord of DataMapping. ActiveRecord is simpeler en minder krachtig, Datamapping is moeilijker en krachtiger.
