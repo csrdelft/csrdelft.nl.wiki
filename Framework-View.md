@@ -1,5 +1,16 @@
 # View
 
+Voor templates wordt [BladeOne](/eftec/bladeone) gebruikt, zie ook de [Blade documentatie](https://laravel.com/docs/5.6/blade) van Laravel, deze is zo goed als één op één te gebruiken.
+
+Templates zijn te vinden in de map `resources/views`. Zie [`BladeRenderer`](/csrdelft/csrdelft.nl/blob/master/lib/view/renderer/BladeRenderer.php) voor extra directives die specifiek voor de stek gemaakt zijn (`@cycle`, `@icon`).
+
+Gebruik in een controller de `view($template, $vars)` functie om een template te renderen. 
+
+Zie hieronder voor informatie over de Smarty implementatie, deze is verouderd.
+-----
+
+# View
+
 Een view is een _implementatie_ van View, een view krijgt een [Model](Framework-Model) toegeworpen en laat deze zien. In principe toont een view slechts het model wat hij meekrijgt van de controller en niets anders, maar op sommige plekken is dit helaas niet netjes gedaan ('Business Logic' moet in Model, niet in View of Controller).
 Dit model kan vanalles zijn, arrays, entities, etc.
 Tip: maak niet de keuze om hier PersistenceModel in te stoppen want dan ga je al snel business logic in de view stoppen!
