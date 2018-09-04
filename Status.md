@@ -27,7 +27,7 @@ Legenda:
 | FotoAlbum           | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
 | CMS                 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   |   | HTML |
 | Layout              | ✔ | ❌ |   |   | ✔ | ✔ | ✔ | ✔ | HTML |
-| SocCie              |   |   |   |   |   |   |   |   | mixed |
+| SocCie              |   |   |   | ✔ | ✔ |   |   |   | mixed |
 | MaalCie             | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
 | Mededelingen        | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
 | Menu                | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
