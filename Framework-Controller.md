@@ -24,15 +24,19 @@ Aan het eind moet `parent::performAction(array)` uitgevoerd worden, deze zorgt e
 
 Functies die in performAction te gebruiken zijn om de parameters te bekijken zijn `$this->getParam($key)` en `$this->getParams($num)`, om respectievelijk de `$key`de parameter op te vragen (named: KVP of positional: REST) of alle parameters na `$num` op te vragen (let op de s in getParams).
 
+Probeer niet teveel logica in `performAction` te stoppen, wat hier gebeurd moet voor _alle_ routes in de controller gelden, dus houdt het generiek.
+
 ### Verzin je functie
 
 De functie die parent::performAction uitvoert moet er uiteindelijk voor zorgen dat `$this->view` een view bevat, deze wordt dan uiteindelijk gerendered met `$view->view()` door index.php.
 
-## Voorbeeld
-```PHP
-require_once 'model/VoorbeeldModel.class.php';
-require_once 'view/VoorbeeldView.class.php';
+Gebruik de hulpfunctie `view($template, $vars)` om een (Blade) view te creeeren. 
 
+## Aanbevolen structuur
+```PHP
+/**
+ * @property VoorbeeldModel $model
+ */
 class VoorbeeldController extends AclController {
   public function __construct($query) {
     parent::__construct($query, VoorbeeldModel::instance());
@@ -52,16 +56,19 @@ class VoorbeeldController extends AclController {
       $this->action = 'bekijken';
       $args = $this->getParams(1);
     }
-    $body = parent::performAction($args);
-    $this->view = new CsrLayoutPage($body);
+    $this->view = parent::performAction($args);
   }
 
   public function lijst() {
-    return new VoorbeeldenView($this->model->find());
+    return view('voorbeeld.lijst', [
+      'voorbeelden' => $this->model->find()
+    ]);
   }
 
   public function bekijken($id) {
-    return new VoorbeeldView($this->model->get($id));
+    return view('voorbeeld.bekijken', [
+      'voorbeeld' => $this->model->get($id)
+    ]);
   }
 }
 ```
