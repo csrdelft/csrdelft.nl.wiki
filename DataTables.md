@@ -14,7 +14,7 @@ $this->addKnop(new ConfirmDataTableKnop(Multiplicity::One(), '/maaltijden/beheer
 De volgende opties zijn er om knoppen eigenschappen te geven.
 
 - `default`
-  * [`CsrDelft\view\formulier\datatable\knop\DefaultDatatableKnop`](/csrdelft/csrdelft.nl/blob/master/lib/view/formulier/datatable/knop/DataTableKnop.php)
+  * [`CsrDelft\view\formulier\datatable\knop\DatatableKnop`](/csrdelft/csrdelft.nl/blob/master/lib/view/formulier/datatable/knop/DataTableKnop.php)
   * standaard ingesteld
   * kijkt naar de multipliciteit die gegeven is, dit slaat op de selectie, `== 1` betekent één geselecteerde item. `> 1` betekend meer dan een geselecteerde item.
   * Zorgt ervoor dat de knop zich gedraagt als een `ajax_knop`, de default actie van knoppen vóór #206 
