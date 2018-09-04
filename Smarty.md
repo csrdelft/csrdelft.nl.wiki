@@ -1,3 +1,5 @@
+# Smarty is verouderd, we gebruiken nu Blade.
+
 # Smarty
 Een template systeem te vinden op http://www.smarty.net/.
 
