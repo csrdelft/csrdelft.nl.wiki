@@ -9,26 +9,30 @@ Legenda:
 * ORM: Object-relational mapping door gebruik te maken van PersistentEntity? en PersistenceModel?.
 * form: Formulieren niet hardcoden met HTML <form> tag maar gebruikmaken van Formulier.class.php.
 * .tpl: Smarty templates om de GUI geheel te scheiden van de PHP code.
+* .blade: Blade templates om de GUI geheel te scheiden van Model/Controller code.
 * API: Application programming interface: HTML, JSON, mixed. 
 
-| Module              | MVC | ACL | DAC | PDO | ORM | form | .tpl | API |
-| ---                 |---|---|---|---|---|---|---| --- |
-| Agenda              | v | v | v | v | v | v | v | mixed |
-| Courant             |   | v | v |   |   |   | v | mixed |
-| Forum               | v | v | v | v | v |   | v | HTML |
-| Groepen             | v | v | v | v | v | v |   | HTML |
-| Documenten          | v | v | v |   |   | v | v | mixed |
-| Eetplan             | v | v | v | v | v | v | v | mixed |
-| Login               | v | v | v | v | v | v | v | mixed |
-| Profiel             | v | v | v | v | v | v | v | HTML |
-| Ledenlijst          |   |   |   |   |   |   |   | mixed |
-| Bibliotheek         |   |   |   |   |   |   | v | mixed |
-| FotoAlbum           | v | v | v | v | v | v | v | mixed |
-| CMS                 | v | v | v | v | v | v |   | HTML |
-| Layout              | v | x |   |   | v | v | v | HTML |
-| SocCie              |   |   |   |   |   |   |   | mixed |
-| MaalCie             | v | v |   | v | v |   | v | HTML |
-| Mededelingen        | v | v |   | v | v |   | v | HTML |
-| Menu                | v | v | v | v | v | v | v | mixed |
-| InstellingenWebstek | v | v |   | v | v |   | v | mixed |
-| Peilingen           | v | v | v | v | v |   | v | HTML |
+| Module              | MVC | ACL | DAC | PDO | ORM | form | .tpl | .blade | API |
+| ---                 |---  |---  |---  |---  |---  |---   |---   |---     | --- |
+| Agenda              | ✔  | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
+| Courant             |   | ✔ | ✔ |   |   |   | ✔ |   | mixed |
+| Forum               | ✔ | ✔ | ✔ | ✔ | ✔ |   | ♻ | ✔ | HTML |
+| Groepen             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   |   | HTML |
+| Documenten          | ✔ | ✔ | ✔ |   |   | ✔ | ✔ |   | mixed |
+| Eetplan             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | mixed |
+| Login               | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
+| Profiel             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | HTML |
+| Ledenlijst          |   |   |   |   |   |   |   |   | mixed |
+| Bibliotheek         |   |   |   |   |   |   | ✔ |   | mixed |
+| FotoAlbum           | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
+| CMS                 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   |   | HTML |
+| Layout              | ✔ | ❌ |   |   | ✔ | ✔ | ✔ | ✔ | HTML |
+| SocCie              |   |   |   |   |   |   |   |   | mixed |
+| MaalCie             | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
+| Mededelingen        | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
+| Menu                | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
+| InstellingenWebstek | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | mixed |
+| Lidinstellingen     |  ✔  |  ✔  |  ✔  |  ✔  |  ✔ | nvt | ♻ |  ✔  | mixed |
+| Peilingen           | ✔ | ✔ | ✔ | ✔ | ✔ |   | ✔ |   | HTML |
+
+♻ = Was ooit zo, nu gerefactored
