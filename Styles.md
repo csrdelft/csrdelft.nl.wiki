@@ -5,7 +5,7 @@ Het basis framework is bootstrap (4.0.0). Je kan in views klassen uit bootstrap 
 ## z-index
 Bootstrap definieert z'n eigen z-indexes. Deze hebben we niet veranderd.
 
-```
+```scss
 $zindex-dropdown:          1000 !default;
 $zindex-sticky:            1020 !default;
 $zindex-fixed:             1030 !default;
