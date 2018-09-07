@@ -3,7 +3,7 @@ We gebruiken scss voor de styles.
 Het basis framework is bootstrap (4.0.0). Je kan in views klassen uit bootstrap gebruiken.
 
 ## z-index
-Bootstrap definieert z'n eigen z-indexes. Deze hebben we niet veranderd.
+Bootstrap definieert z'n eigen z-indexes. Deze hebben we niet veranderd, alleen wat toegevoegd.
 
 ```scss
 $zindex-zijbalk:           800; // Van ons
