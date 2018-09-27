@@ -1,10 +1,16 @@
-# View
+# Template View
 
 Voor templates wordt [BladeOne](/eftec/bladeone) gebruikt, zie ook de [Blade documentatie](https://laravel.com/docs/5.6/blade) van Laravel, deze is zo goed als één op één te gebruiken.
 
 Templates zijn te vinden in de map `resources/views`. Zie [`BladeRenderer`](/csrdelft/csrdelft.nl/blob/master/lib/view/renderer/BladeRenderer.php) voor extra directives die specifiek voor de stek gemaakt zijn (`@cycle`, `@icon`).
 
-Gebruik in een controller de `view($template, $vars)` functie om een template te renderen. 
+Gebruik in een controller de `view($template, $vars)` functie om een template te renderen.
+
+# Json view
+
+Met de klasse `CsrDelft\view\JsonResponse` kun je json terugsturen naar de client. Aan een JsonResponse kun je een object meegeven die wordt omgezet naar json met `json_encode`.
+
+# Overige views
 
 Zie hieronder voor informatie over de Smarty implementatie, deze is verouderd.
 -----
