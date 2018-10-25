@@ -69,4 +69,3 @@ _Mogen alle opties aangepast worden door de eigenaar? Denk aan het veranderen va
 * `peiling_id`_onveranderd_
 * `uid` _onveranderd_
 
-
