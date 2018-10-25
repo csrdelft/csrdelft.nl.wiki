@@ -40,6 +40,10 @@
 ### Niet nu
 * Mogelijkheid om stem aan te passen
    * Dit breekt hoe peilingen nu werken, het zou de anonimiteit verwijderen.
+
+## Vragen
+* Kan iemand er voor kiezen om niet op alles te stemmen?
+
 ## Nieuwe Model (WIP)
 ### Peiling
 * `id` _onveranderd_
@@ -58,4 +62,11 @@ _Mogen alle opties aangepast worden door de eigenaar? Denk aan het veranderen va
 * `peiling_id` _onveranderd_
 * `titel` _hernoemd_
 * `beschrijving`
-* `stemmen`
+* `stemmen` _onveranderd_
+* `ingebracht_door`: `uid`
+
+### PeilingStem
+* `peiling_id`_onveranderd_
+* `uid` _onveranderd_
+
+
