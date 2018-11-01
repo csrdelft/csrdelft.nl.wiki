@@ -44,6 +44,7 @@
 ## Vragen
 * Kan iemand er voor kiezen om niet op alles te stemmen?
 * Kan een optie verwijderd worden? Wat als er al op gestemd is?
+* Tot op welk niveau is het bewerken van peilingen oké?
 
 ## Nieuwe Model (WIP)
 ### Peiling
