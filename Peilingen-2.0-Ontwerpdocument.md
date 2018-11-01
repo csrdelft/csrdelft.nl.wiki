@@ -43,6 +43,7 @@
 
 ## Vragen
 * Kan iemand er voor kiezen om niet op alles te stemmen?
+* Kan een optie verwijderd worden? Wat als er al op gestemd is?
 
 ## Nieuwe Model (WIP)
 ### Peiling
