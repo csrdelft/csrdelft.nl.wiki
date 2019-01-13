@@ -23,3 +23,11 @@ Shortcut voor `link_for` in `common.view.functions.php`, accepteert de volgende 
  * `activeClass`: De className van de link als de link naar deze pagina verwijst.
 
 Bijvoorbeeld `@link('Overzicht', '/fiscaat', 'nav-link', 'active')`
+
+### `@stylesheet`
+
+Wordt bij het compileren voor productie vervangen door de html van de juiste stylesheet, dan hoeft dit op een later moment niet meer te gebeuren. 
+
+### `@script`
+
+Zelfde als `@stylsheet`.
