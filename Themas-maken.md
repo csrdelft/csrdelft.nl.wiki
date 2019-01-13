@@ -11,3 +11,4 @@ Het aanmaken van een nieuw thema voor de stek is aardig simpel, met het volgende
 3. Verander de waardes van de variabelen, je kan nu `!default` weghalen, want je wil niet dat de waarde op een andere plek nog gezet kan worden.
 4. Is er een waarde die je wil aanpassen waar geen variabele van is, maak dan een variabele aan en zet deze in `_defaults.scss`. Hierdoor blijven alle andere thema's werken en kun je zelf de waarde veranderen in je eigen thema.
 5. Je kan in je thema ook extra css toevoegen, maar doe dit niet te veel. Hierdoor kan het een bende worden.
+6. Alle waardes die je niet hebt aangepast kun je weghalen, zodat het netjes wordt en je geen `!default` meer in je thema hebt staan.
