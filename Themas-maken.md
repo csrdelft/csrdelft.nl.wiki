@@ -7,6 +7,7 @@ Het aanmaken van een nieuw thema voor de stek is aardig simpel, met het volgende
 
 ## Het maken van je thema
 1. Kopieer de inhoud van `resources/assets/sass/_defaults.scss` naar je eigen `scss` bestand. 
+2. Plaats `@import "../base";` aan het einde van het thema.
 2. De waardes die in `_defaults.scss` staan worden gebruikt als je niets insteld in je eigen thema. De waardes in `_defaults.scss` zijn alle mogelijke variabelen die er op dit moment zijn.
 3. Verander de waardes van de variabelen, je kan nu `!default` weghalen, want je wil niet dat de waarde op een andere plek nog gezet kan worden.
 4. Is er een waarde die je wil aanpassen waar geen variabele van is, maak dan een variabele aan en zet deze in `_defaults.scss`. Hierdoor blijven alle andere thema's werken en kun je zelf de waarde veranderen in je eigen thema.
