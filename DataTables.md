@@ -2,9 +2,15 @@ In de stek worden op allerlei plekken datatables gebruikt, datatables is een jQu
 
 Er is een php wrapper voor datatables gebouwd om deze met php te kunnen op bouwen met behulp van het framework.
 
+Zie [`initDataTable`](https://github.com/csrdelft/csrdelft.nl/blob/master/resources/assets/js/context.js#L110) voor de initializatie code van DataTables. Deze ontvangt een settings object vanuit de php, dit settingsobject wordt gemaakt in de [`DataTable`](https://github.com/csrdelft/csrdelft.nl/blob/master/lib/view/datatable/DataTable.php) klasse. De datatables api is heel erg declaratief waardoor dit op een elegante manier kan gebeuren.
+
+## API
+
+Het bestand [`api.ts`](https://github.com/csrdelft/csrdelft.nl/blob/master/resources/assets/js/datatable/api.ts) is losgetrokken omdat anders de externe stek op datatables zou leunen terwijl dat niet nodig is. Er zijn een aantal functies in de knoppen code die datatables gebruikt en die worden ook op de externe stek geladen, maar de externe stek heeft geen datatables.
+
 ## Knoppen
 
-Boven een datatable staat bijna altijd een rij met knoppen, het aanmaken van een knop is heel makkelijk.
+Boven een datatable staat bijna altijd een rij met knoppen, het aanmaken van een knop is heel makkelijk. Ze zijn geïmplementeerd in [`buttons.ts`](https://github.com/csrdelft/csrdelft.nl/blob/master/resources/assets/js/datatable/buttons.ts)
 
 ```php
 // In een DataTable class' __construct
