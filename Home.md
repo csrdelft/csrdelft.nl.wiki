@@ -2,7 +2,7 @@
 
 Welkom op de PubCie wiki!
 
-Op dit moment is het nog een aardig zooitje, zie [Status](Status) voor de huidige vooruitgang.
+Zie [Status](Status) voor de huidige vooruitgang in refactorings en dergelijke.
 
 ## Framework
 
