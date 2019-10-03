@@ -8,31 +8,32 @@ Legenda:
 * PDO: PHP Data Objects door gebruik te maken van Database.class.php.
 * ORM: Object-relational mapping door gebruik te maken van PersistentEntity? en PersistenceModel?.
 * form: Formulieren niet hardcoden met HTML <form> tag maar gebruikmaken van Formulier.class.php.
-* .tpl: Smarty templates om de GUI geheel te scheiden van de PHP code.
+* .tpl: Smarty templates om de GUI geheel te scheiden van de PHP code. (deprecated)
 * .blade: Blade templates om de GUI geheel te scheiden van Model/Controller code.
 * API: Application programming interface: HTML, JSON, mixed. 
 
 | Module              | MVC | ACL | DAC | PDO | ORM | form | .tpl | .blade | API |
 | ---                 |---  |---  |---  |---  |---  |---   |---   |---     | --- |
-| Agenda              | ✔  | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
-| Courant             |   | ✔ | ✔ |   |   |   | ✔ |   | mixed |
+| Agenda              | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | mixed |
+| Courant             | ✔ | ✔ | ✔ | ✔ | ✔ |  | ✔ | ~ | mixed |
 | Forum               | ✔ | ✔ | ✔ | ✔ | ✔ |   | ♻ | ✔ | HTML |
 | Groepen             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   |   | HTML |
-| Documenten          | ✔ | ✔ | ✔ |   |   | ✔ | ✔ |   | mixed |
+| Documenten          | ✔ | ✔ | ✔ |   |   | ✔ | ♻ | ✔ | mixed |
 | Eetplan             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | mixed |
 | Login               | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
-| Profiel             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | HTML |
+| Profiel             | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | HTML |
 | Ledenlijst          |   |   |   |   |   |   |   |   | mixed |
-| Bibliotheek         |   |   |   |   |   |   | ✔ |   | mixed |
+| Bibliotheek         | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
 | FotoAlbum           | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
 | CMS                 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   |   | HTML |
 | Layout              | ✔ | ❌ |   |   | ✔ | ✔ | ✔ | ✔ | HTML |
 | SocCie              |   |   |   | ✔ | ✔ |   |   |   | mixed |
 | MaalCie             | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
 | Mededelingen        | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
-| Menu                | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |   | mixed |
-| InstellingenWebstek | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | mixed |
+| Menu                | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | mixed |
+| InstellingenWebstek | ✔ | ✔ |   | ✔ | ✔ |   | ♻ | ✔ | mixed |
 | Lidinstellingen     |  ✔  |  ✔  |  ✔  |  ✔  |  ✔ | nvt | ♻ |  ✔  | mixed |
-| Peilingen           | ✔ | ✔ | ✔ | ✔ | ✔ |   | ✔ |   | HTML |
+| Peilingen           | ✔ | ✔ | ✔ | ✔ | ✔ |   | ♻ | ✔ | HTML |
+| Commissievoorkeuren | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | HTML |
 
 ♻ = Was ooit zo, nu gerefactored
