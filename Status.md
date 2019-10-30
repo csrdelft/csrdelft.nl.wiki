@@ -29,7 +29,7 @@ Legenda:
 | Layout              | ✔ | ❌ |   |   | ✔ | ✔ | ✔ | ✔ | HTML |
 | SocCie              |   |   |   | ✔ | ✔ |   |   |   | mixed |
 | MaalCie             | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
-| Mededelingen        | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
+| ~Mededelingen~      | ✔ | ✔ |   | ✔ | ✔ |   | ✔ |   | HTML |
 | Menu                | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ♻ | ✔ | mixed |
 | InstellingenWebstek | ✔ | ✔ |   | ✔ | ✔ |   | ♻ | ✔ | mixed |
 | Lidinstellingen     |  ✔  |  ✔  |  ✔  |  ✔  |  ✔ | nvt | ♻ |  ✔  | mixed |
