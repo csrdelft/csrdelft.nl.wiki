@@ -7,15 +7,16 @@ De trait `CsrDelft\model\OrmTrait` is er om er voor te zorgen dat de overstap ma
 ## Entity ombouwen
 
 1. Laat de entity class niets extenden
+1. Verplaats de entity class naar `lib/entity`
 1. Voeg `use Doctrine\ORM\Mapping as ORM;` toe  aan de usings.
 1. Voeg een annotatie toe om te verwijzen naar de repository (model) en eventueel `@ORM\Table('tablename')`
 ```php
 /**
- * @ORM\Entity(repositoryClass="CsrDelft\model\eetplan\EetplanRepository")
+ * @ORM\Entity(repositoryClass="CsrDelft\repository\eetplan\EetplanRepository")
  */
 class Eetplan {
 ```
-4. Voeg annotaties toe aan de properties (zie https://www.doctrine-project.org/projects/doctrine-orm/en/latest/reference/basic-mapping.html), ze kunnen gewoon public blijven.
+5. Voeg annotaties toe aan de properties (zie https://www.doctrine-project.org/projects/doctrine-orm/en/latest/reference/basic-mapping.html), ze kunnen gewoon public blijven.
 ```php
 /**
  * @ORM\Column(type="string", length=4)
@@ -23,12 +24,12 @@ class Eetplan {
  */
 public $uid;
 ```
-5. Verwijder de static attributen die door het orm gebruikt werden.
+6. Verwijder de static attributen die door het orm gebruikt werden.
 
 ## Model ombouwen
 
 1. Laat het model `Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository` extenden ipv `PersistenceModel`. En hernoem naar `<Entity>Repository` (voor het overzicht).
-
+2. Verplaats het model naar `lib/entity`
 2. Repareer de constructor van het model
 
 ```php
@@ -36,22 +37,9 @@ public function __construct(ManagerRegistry $registry) {
 	parent::__construct($registry, /*EntityClass*/Eetplan::class);
 }
 ```
-3. Loop alle plekken na waar er functies op de model worden aangeroepen (bijv. `count`, `retrieveByUUID`) en controleer of deze gedefinieerd zijn. Breidt `OrmTrait` uit waar nodig.
+4. Loop alle plekken na waar er functies op de model worden aangeroepen (bijv. `count`, `retrieveByUUID`) en controleer of deze gedefinieerd zijn. Breidt `OrmTrait` uit waar nodig.
 
-4. Zorg er voor dat op alle plekken de repository door de servicecontainer wordt opgepakt. Gebruik desnoods `ContainerFacade::getContainer()->get(Repository::class)` om aan de repository te komen.
-
-## Repository registreren
-
-Omdat nog lang niet alle modellen geschikt zijn om door de servicecontainer geladen te worden is het nu nodig om expliciet aan te geven dat een service in de `model` map geregistreerd moet worden:
-
-```yaml
-# services.yaml
-services:
-  ...
-
-  CsrDelft\model\eetplan\EetplanRepository:
-```
-Zodra alle modellen over zijn kan dit generiek opgepakt worden. Hiervoor moeten alle bestanden in de  `model` map een publieke constructor hebben met alleen parameters die terug te vinden zijn in de service container.
+5. Zorg er voor dat op alle plekken de repository door de servicecontainer wordt opgepakt. Gebruik desnoods `ContainerFacade::getContainer()->get(Repository::class)` om aan de repository te komen.
 
 ## Verdere zaken
 
