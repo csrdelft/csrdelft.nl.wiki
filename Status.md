@@ -13,7 +13,7 @@ Legenda:
 * API: Application programming interface: HTML, JSON, mixed. 
 
 | Module              | MVC | ACL | DAC | PDO | ORM | form | .blade | API |
-| ---                 |---  |---  |---  |---  |---  |---   |---   |---     | --- |
+| ---                 |---  |---  |---  |---  |---  |---   |---     | --- |
 | Agenda              | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | mixed |
 | Courant             | ✔ | ✔ | ✔ | ✔ | ✔ |  | ✔ | mixed |
 | Forum               | ✔ | ✔ | ✔ | ✔ | ✔ |   | ✔ | HTML |
