@@ -29,7 +29,7 @@ public $uid;
 ## Model ombouwen
 
 1. Laat het model `Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository` extenden ipv `PersistenceModel`. En hernoem naar `<Entity>Repository` (voor het overzicht).
-2. Verplaats het model naar `lib/entity`
+2. Verplaats het model naar `lib/repository `
 2. Repareer de constructor van het model
 
 ```php
@@ -37,7 +37,7 @@ public function __construct(ManagerRegistry $registry) {
 	parent::__construct($registry, /*EntityClass*/Eetplan::class);
 }
 ```
-4. Loop alle plekken na waar er functies op de model worden aangeroepen (bijv. `count`, `retrieveByUUID`) en controleer of deze gedefinieerd zijn. Breidt `OrmTrait` uit waar nodig.
+4. Loop alle plekken na waar er functies op de model worden aangeroepen (bijv. `count`, `retrieveByUUID`) en controleer of deze gedefinieerd zijn. Breid `OrmTrait` uit waar nodig.
 
 5. Zorg er voor dat op alle plekken de repository door de servicecontainer wordt opgepakt. Gebruik desnoods `ContainerFacade::getContainer()->get(Repository::class)` om aan de repository te komen.
 
