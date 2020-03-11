@@ -1,8 +1,6 @@
-# Caching
-
 Met Memcached kun je de stek best wel wat versnellen. Hier wordt uitgelegd hoe je dit op Windows kan instellen. Voor linux kun je het waarschijnlijk zelf wel en anders kun je in de Docker configuratie kijken.
 
-## Installeren van Memcached
+# Installeren van Memcached
 
 Er is geen build van de laatste versie van Memcached voor windows beschikbaar, maar een oude versie is prima. Op Syrinx draait ook een best wel oude versie.
 
@@ -15,7 +13,7 @@ Het kan handig zijn om Memcached als service te draaien, dan staat ie altijd aan
 
 Met [NSSM](https://nssm.cc) kun je een executable als Windows service installeren. Dit werkt heel goed met Memcached.
 
-## Installeren van Memcache in PHP
+# Installeren van Memcache in PHP
 
 Er zijn twee PHP extensies voor Memcached, namelijk [Memcached](https://www.php.net/manual/en/book.memcached.php) en [Memcache](https://www.php.net/manual/en/book.memcache.php). Memcached is nieuwer, maar op Syrinx is alleen Memcache geinstalleerd. Hier voor is de [`MemcacheCache`](https://github.com/csrdelft/csrdelft.nl/blob/master/lib/common/cache/MemcacheCache.php) CacheProvider gemaakt, deze zorgt voor goede interactie.
 
@@ -29,7 +27,7 @@ extension=memcache
 
 Start hierna Apache opnieuw op.
 
-## Configureren van de cache
+# Configureren van de cache
 
 Voeg de volgende regels toe aan `.env.local`:
 
@@ -50,7 +48,7 @@ Geen cache ingesteld
 
 Wel een cache ingesteld
 
-## Werking van de cache
+# Werking van de cache
 
 Er zijn twee caches `cache.app` en `doctrine.orm.second_level_cache`, de eerste is in code te gebruiken en de tweede is intern voor Doctrine. De caches zijn geconfigureerd in `config/custom/memcache.yaml` en de configuratie wordt dus alleen ingeladen als memcache ondersteund wordt en geconfigureerd is. 
 
